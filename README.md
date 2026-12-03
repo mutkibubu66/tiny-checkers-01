@@ -28,6 +28,8 @@ Practice instance trial-0 (local kit env), rebuilt Dec 2 after the
 first engine file was lost in a VM wipe: Elo **~1014** (4 won,
 10 drawn, 10 lost over 24 games, mostly against the depth-6 house
 level, rated 1087), 221 s of the 360 s clock, slowest move ~0.6 s.
+Fresh re-trial Dec 3 (fresh kit, same main.py): Elo **1082**
+(1 won, 16 drawn, 7 lost), replay matched byte for byte, 272.9 s.
 (The first build measured Elo 1212, 6W/13D/5L, 241 s; the rebuild is
 weaker but well inside the clock — the first build finished with
 only ~10 s of clock left, which risked losing late games on time.)
