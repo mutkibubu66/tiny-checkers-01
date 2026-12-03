@@ -30,6 +30,10 @@ first engine file was lost in a VM wipe: Elo **~1014** (4 won,
 level, rated 1087), 221 s of the 360 s clock, slowest move ~0.6 s.
 Fresh re-trial Dec 3 (fresh kit, same main.py): Elo **1082**
 (1 won, 16 drawn, 7 lost), replay matched byte for byte, 272.9 s.
+Dec 3 the engine was rewritten in the submit session's own words
+(same algorithm, same strength — verified move-for-move identical
+on test positions): fresh trial of the rewritten engine, Elo **1120**
+(5 won, 13 drawn, 6 lost), replay matched byte for byte.
 (The first build measured Elo 1212, 6W/13D/5L, 241 s; the rebuild is
 weaker but well inside the clock — the first build finished with
 only ~10 s of clock left, which risked losing late games on time.)
